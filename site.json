@@ -1,0 +1,10 @@
+{
+  "description": "Présentez votre CV en ligne avec une page professionnelle pour mettre en valeur votre parcours, vos compétences et votre expérience auprès des recruteurs.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
